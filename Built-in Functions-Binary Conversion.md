@@ -11,7 +11,12 @@ To write a Python program to convert the number **16** into its **binary represe
 ## 🧾 Program
 
 Add Code Here
-
+```
+a = 16
+binary_value = bin(a)
+print(binary_value)
+```
 ## Output
-
+0b10000
 ## Result
+  The number 16 is converted to its binary string representation '0b10000' using Python's built-in bin() function (where 0b indicates a binary literal and 10000 represents $1 \times 2^4 = 16$).
